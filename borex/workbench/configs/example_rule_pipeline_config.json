@@ -1,0 +1,40 @@
+{
+  "pipeline": {
+    "mode": "sequential",
+    "operator": "AND",
+    "required_rules": ["trend_body", "body_size", "momentum"],
+    "rules": [
+      {
+        "id": "trend_body",
+        "type": "close_above_open",
+        "version": "1.0.0",
+        "enabled": true,
+        "params": {}
+      },
+      {
+        "id": "body_size",
+        "type": "min_body_fraction",
+        "version": "1.0.0",
+        "enabled": true,
+        "params": {"min_fraction": 0.20}
+      },
+      {
+        "id": "momentum",
+        "type": "prior_close_higher",
+        "version": "1.0.0",
+        "enabled": true,
+        "params": {}
+      }
+    ],
+    "decision": {
+      "side": "buy",
+      "sl_pips": 10.0,
+      "tp_pips": 20.0,
+      "pip_size": 0.0001
+    }
+  },
+  "signal_cooldown": 1,
+  "feature_provider_versions": {
+    "synthetic_h1": "1.0.0"
+  }
+}

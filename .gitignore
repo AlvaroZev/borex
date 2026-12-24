@@ -11,7 +11,9 @@ build/
 .pytest_cache/
 data/cache/
 data/runs/
+data/evidence_packs/
 data/*.csv
 data/*.db
 data/*.log
+download/
 *.ex5

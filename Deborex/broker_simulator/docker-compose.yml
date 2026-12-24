@@ -1,0 +1,20 @@
+# Local offline orchestration skeleton — no MT5, no external broker.
+services:
+  marketdata:
+    build:
+      context: .
+      dockerfile: services/Dockerfile
+    command: ["python", "-m", "deborex.cli", "inventory", "--out", "/data/inventory"]
+    volumes:
+      - ../../data/cache/mt5:/data/cache/mt5:ro
+      - ./data:/data
+    profiles: ["tools"]
+
+  broker:
+    build:
+      context: .
+      dockerfile: services/Dockerfile
+    command: ["python", "-c", "print('broker service stub — use CLI replay for now')"]
+    volumes:
+      - ../../data/cache/mt5:/data/cache/mt5:ro
+      - ./data:/data

@@ -1,0 +1,122 @@
+{
+  "source": "C:\\Users\\azeva\\OneDrive\\Documentos\\ReportHistory-53074439.html",
+  "sha256": "89b467523651e331468707d9e5c049dba8d8f93b9a47c84e40ea1e3a48c8d918",
+  "bytes": 579024,
+  "from_date": "2026.10.05",
+  "section_row_counts": {
+    "HEADER": 6,
+    "Positions": 127,
+    "Orders": 277,
+    "Deals": 314,
+    "Results": 15
+  },
+  "positions_all": 125,
+  "orders_all": 275,
+  "deals_all": 277,
+  "positions_from_cutoff": 97,
+  "orders_from_cutoff": 219,
+  "deals_from_cutoff": 220,
+  "symbols_positions_cutoff": [
+    "AUDCAD",
+    "AUDCHF",
+    "AUDJPY",
+    "AUDSGD",
+    "CHFJPY",
+    "CHFSGD",
+    "EURAUD",
+    "EURCAD",
+    "EURJPY",
+    "EURNOK",
+    "EURNZD",
+    "EURSEK",
+    "EURZAR",
+    "GBPCHF",
+    "GBPJPY",
+    "GBPNOK",
+    "GBPSEK",
+    "NOKJPY",
+    "NOKSEK",
+    "SEKJPY",
+    "SGDJPY",
+    "USDCAD",
+    "USDCZK",
+    "USDDKK",
+    "USDHUF",
+    "USDJPY",
+    "USDMXN",
+    "USDNOK",
+    "USDPLN",
+    "USDSEK",
+    "USDTHB",
+    "USDZAR"
+  ],
+  "open_date_counts_cutoff": [
+    [
+      "2026.10.07",
+      35
+    ],
+    [
+      "2026.10.06",
+      29
+    ],
+    [
+      "2026.10.08",
+      21
+    ],
+    [
+      "2026.10.09",
+      11
+    ],
+    [
+      "2026.10.05",
+      1
+    ]
+  ],
+  "side_counts_cutoff": [
+    [
+      "sell",
+      55
+    ],
+    [
+      "buy",
+      42
+    ]
+  ],
+  "sample_position": {
+    "open_time": "2026.10.05 22:00:30",
+    "position_id": "1988115145",
+    "symbol": "EURSEK",
+    "side": "sell",
+    "comment": "bx_h1|alexg10|EURSEK=X|s",
+    "volume": "0.26",
+    "open_price": "11.25534",
+    "sl": "11.27771",
+    "tp": "11.14484",
+    "close_time": "2026.10.05 23:17:26",
+    "close_price": "11.26895",
+    "commission": "-1.82",
+    "swap": "0.00",
+    "profit": "-35.23"
+  },
+  "sample_deal": {
+    "time": "2026.10.05 21:41:30",
+    "deal_id": "1597999066",
+    "symbol": "",
+    "type": "balance",
+    "direction": "",
+    "volume": "",
+    "price": "",
+    "order_id": "",
+    "cost": "",
+    "commission": "0.00",
+    "fee": "0.00",
+    "swap": "0.00",
+    "profit": "5 000.00",
+    "balance": "5 993.29",
+    "comment": ""
+  },
+  "account_line_guess": [
+    "Account:",
+    "53074439 (USD, ICMarketsSC-Demo, demo, Hedge)"
+  ]
+}

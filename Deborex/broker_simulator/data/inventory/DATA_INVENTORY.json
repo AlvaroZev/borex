@@ -1,0 +1,1202 @@
+[
+  {
+    "symbol": "AUDCAD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDCADX\\1m.parquet",
+    "hash": "5ebacf857721cb36ec3c56641de0f5afec82c35c6b4031c9900f4ced28fed74d",
+    "price_basis": "unknown",
+    "n": 136135,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDCAD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDCADX\\1h.parquet",
+    "hash": "6c40934127038a99cfc3be540555c72e87f39452c8b96abd31f9588f17f603a1",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "AUDCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDCHFX\\1m.parquet",
+    "hash": "280cdc2c8c3de7b3c781f69b7dc31fbf2e0feb9d78da78724b27610ad69ae356",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDCHFX\\1h.parquet",
+    "hash": "f94934681258a8a32e662c8f1a84cb161a8b1157b2325399c13b0dddf70a86d8",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "AUDJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDJPYX\\1m.parquet",
+    "hash": "2e939cd28d58f61276d7110a34905d834461ca1c0df7ed52c108bd69d43794a8",
+    "price_basis": "unknown",
+    "n": 136104,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDJPYX\\1h.parquet",
+    "hash": "adb743be497cf8220f46316e824688e00861c4db947de248924824c9d5041c6a",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "AUDNZD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDNZDX\\1m.parquet",
+    "hash": "cd4be83c8996d3e1410263206792c9b7278f5e5bdc616ee62e7ea75c530a9d0b",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDNZD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDNZDX\\1h.parquet",
+    "hash": "437616d15967576dbb02548beea43a552b3a84a871bb31a3b0d32ea08cf0f395",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "AUDSGD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDSGDX\\1m.parquet",
+    "hash": "8ccd47a24701c51bb0e21cbf2104cbf00dc0cf75f76dc0602194ce708f1a0323",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDSGD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDSGDX\\1h.parquet",
+    "hash": "282086bf18d27c2b742eebfda39d35bd59522c6f68b1c692b6098b7fbb0abae4",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "AUDUSD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDUSDX\\1m.parquet",
+    "hash": "d14a1c0fe90c9acebc4de7ddb25567a798a845d8410bbab87ffabf19c61489d5",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "AUDUSD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\AUDUSDX\\1h.parquet",
+    "hash": "971a2bdcdaf05cd0a6425bea852a9a38bbe994dcfb94b442655af75e184a83fa",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "CADCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\CADCHFX\\1m.parquet",
+    "hash": "9f888ed32df19c935122e3ce7524fd9fc25881881371785e3542b34669278adc",
+    "price_basis": "unknown",
+    "n": 136148,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "CADCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\CADCHFX\\1h.parquet",
+    "hash": "055aab688a8a6b33d42494ad616bb87a457cc00b52b5ed9e13e2bbf06e35db90",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "CADJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\CADJPYX\\1m.parquet",
+    "hash": "22a97da363c2cd134afa44c58eba5e2d2431c2432c3eb0fa3d8613ebdafe678e",
+    "price_basis": "unknown",
+    "n": 136107,
+    "min": "2026-06-02 03:12:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "CADJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\CADJPYX\\1h.parquet",
+    "hash": "071fb368d9c0d4146cbd0fb89b6b9e762e206303b6bd82e85dd68696f9a63e97",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "CHFJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\CHFJPYX\\1m.parquet",
+    "hash": "6b32cfa17112fcd3326ad4dadcb5d85f3e7266db7178013ec732ce5a330a90c7",
+    "price_basis": "unknown",
+    "n": 136148,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "CHFJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\CHFJPYX\\1h.parquet",
+    "hash": "f7cb86866cfdaafa1a3387d96341b752a1fbc728b165d071ccc3e6bb00682221",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "CHFSGD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\CHFSGDX\\1m.parquet",
+    "hash": "c6ed8701d83d1c1797442eb352460e01ad64cf7fa5c133e253339a145fb33873",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "CHFSGD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\CHFSGDX\\1h.parquet",
+    "hash": "75535539c73c5833eccfdab6486e8f8b1ade948a7cf2ca2eec8afbc21d196430",
+    "price_basis": "unknown",
+    "n": 6648,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURAUD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURAUDX\\1m.parquet",
+    "hash": "9c6e5c05c71ee583e749efcfb50b9b1b5c9cf54407d5509f373dd75e4700a008",
+    "price_basis": "unknown",
+    "n": 136160,
+    "min": "2026-06-02 02:12:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURAUD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURAUDX\\1h.parquet",
+    "hash": "314a5b4c49d9a8dd80a0dcd770bdcc28759a1c7fe595645ebc990065f5b8a5db",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURCAD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURCADX\\1m.parquet",
+    "hash": "d9d24c06ef4008c34f06bf15df9cde33f0583229b07300ada70cc5c3fd3a7f25",
+    "price_basis": "unknown",
+    "n": 136148,
+    "min": "2026-06-02 03:14:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURCAD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURCADX\\1h.parquet",
+    "hash": "47ea97442aae6e23d026dae88cd71a4276dc0177c19d2b8efe0c57c8a88fb5cd",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURCHFX\\1m.parquet",
+    "hash": "3a86a83c492d1257a7e480d2002371d0a9b489e395a56280ac4e10172d09fca7",
+    "price_basis": "unknown",
+    "n": 136174,
+    "min": "2026-06-02 01:20:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURCHFX\\1h.parquet",
+    "hash": "4e5b2e01a5c795ecd433f379e98d8fc77e1a79f4601d43ecb08c451d01fb58a8",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURDKK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURDKKX\\1m.parquet",
+    "hash": "ebb9f376e44a4b204e830f4030ffbffef717abeb0f5bc50162fa6e7764f60ea8",
+    "price_basis": "unknown",
+    "n": 136167,
+    "min": "2026-06-01 21:30:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURDKK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURDKKX\\1h.parquet",
+    "hash": "df1d46bb8968f2c26b91285c7781df2b3a7342068b8e9d74b0828a26f09065cf",
+    "price_basis": "unknown",
+    "n": 6720,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURGBP",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURGBPX\\1m.parquet",
+    "hash": "ba9642052c6827ae5db905216ab2470f22c165f4692708107c1c375a76493551",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURGBP",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURGBPX\\1h.parquet",
+    "hash": "53e4fb0417a9f0f92ed09cf1e4126b8c1a2eb338b57dd60ca3e268d0741944ba",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURHKD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURHKDX\\1m.parquet",
+    "hash": "19fd50d32e7257e4255cc3987fc953b6118d8ef47303f1dc90cfe18dd78ed464",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURHKD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURHKDX\\1h.parquet",
+    "hash": "2fa73f8d34782d12393ac599c4372a262858eee52990df8f4b1e2b0a3139152f",
+    "price_basis": "unknown",
+    "n": 6720,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURJPYX\\1m.parquet",
+    "hash": "0bbb420161c2dcca90fbdc5cd22c459e043b822ce45d6b5e23656bef230630a4",
+    "price_basis": "unknown",
+    "n": 136133,
+    "min": "2026-06-02 01:06:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURJPYX\\1h.parquet",
+    "hash": "b35bb545423e6192a15c9b3f5d8d67525d9c85704c46b0ade7834bf3fe6900ed",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURNOK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURNOKX\\1m.parquet",
+    "hash": "e176b4085d46d31134e430a51f7830b0774f56b8a29b62a3252ad44d2e5c0791",
+    "price_basis": "unknown",
+    "n": 136173,
+    "min": "2026-06-01 21:28:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURNOK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURNOKX\\1h.parquet",
+    "hash": "ed1a06149bae4ffed64fdccf2c1eb0525aed7eee3f7f771dddc78d0a94e81b4d",
+    "price_basis": "unknown",
+    "n": 6717,
+    "min": "2025-09-21 22:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURNZD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURNZDX\\1m.parquet",
+    "hash": "ea56b545b6091505e42c3787b76f36a6512c7bab9dc8d2f07fdc48eddb8bf3c3",
+    "price_basis": "unknown",
+    "n": 136150,
+    "min": "2026-06-02 02:03:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURNZD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURNZDX\\1h.parquet",
+    "hash": "b5a34213cc407622690db4f18be04beb2b47461189d6eb23e64e689f142c911a",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURPLN",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURPLNX\\1m.parquet",
+    "hash": "6deb43502857139b4e2e606b7ec32c1e0240b82596d06137d03a79d566349e1f",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURPLN",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURPLNX\\1h.parquet",
+    "hash": "240ee356118f7d8c5c6a4cf0f5780489c31c697c629f60341baebc83d29b3693",
+    "price_basis": "unknown",
+    "n": 6720,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURSEK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURSEKX\\1m.parquet",
+    "hash": "516b030ab83b5926bd6b29c7692d39291b0c7eec21b2ee6e1269753650bbd611",
+    "price_basis": "unknown",
+    "n": 136120,
+    "min": "2026-06-02 02:22:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURSEK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURSEKX\\1h.parquet",
+    "hash": "c9040378aad4e10d554b50557bf6c887bc02d4d913e54be1e1726695398184c0",
+    "price_basis": "unknown",
+    "n": 6719,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURSGD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURSGDX\\1m.parquet",
+    "hash": "1125a2580f2e98b77533a81338f42e786b30cd07643167a92b188dbbefe02946",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURSGD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURSGDX\\1h.parquet",
+    "hash": "08e16f3f20f5e03c4e2a5646a51be9bbfeffbe4980c1845ebca55e64c3114b51",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURTRY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURTRYX\\1m.parquet",
+    "hash": "02bd7b4fd1e26f7829c1bd9e0669dc7b397a7b91560657f4bc1c74a4e88c3b13",
+    "price_basis": "unknown",
+    "n": 136231,
+    "min": "2026-06-01 21:12:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURTRY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURTRYX\\1h.parquet",
+    "hash": "c8c43da23efc988e317a77b94ba9b29d5befca1ba4f49b2c7534b30b648afb7c",
+    "price_basis": "unknown",
+    "n": 6718,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURUSD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURUSDX\\1m.parquet",
+    "hash": "899f45017b06e985ed8c2b2660614c73bc5e66d6be56ad6c0080350c88e1b5eb",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 05:23:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURUSD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURUSDX\\1h.parquet",
+    "hash": "88cf62df4fd7e727c5fe170b45191b01197fe4579560857731e51421494e8ceb",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "EURZAR",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\EURZARX\\1m.parquet",
+    "hash": "11cd244c08451066345fe9c495062a680f1e0bf78c272b413634ac8f6aff8313",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "EURZAR",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\EURZARX\\1h.parquet",
+    "hash": "750d0a27d2f43c88625fbefaa5b104a234eec7517078d2a07f8561ea9842d3ac",
+    "price_basis": "unknown",
+    "n": 6720,
+    "min": "2025-09-21 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPAUD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPAUDX\\1m.parquet",
+    "hash": "e7f91d0dd0aba3cb3a06c18e4b296c45c3a829f1257036a929c3f944b22c7e44",
+    "price_basis": "unknown",
+    "n": 136138,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPAUD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPAUDX\\1h.parquet",
+    "hash": "ce8efae926914993c34fe8be640dae564481879c5ea7d1a9d9a7ab1ec00559c7",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPCAD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPCADX\\1m.parquet",
+    "hash": "ee0a8313cc2ed6f73416006013b98fd587ca8be6f14da02cba71268263f709c6",
+    "price_basis": "unknown",
+    "n": 136148,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPCAD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPCADX\\1h.parquet",
+    "hash": "64f7e4cefc2d82da4c72b0c93fd4333abf00ce6a87b607161b7b712031f30549",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPCHFX\\1m.parquet",
+    "hash": "87fbd1309fdc9c5989bb039da295978cedeee65e52011ad2b0b5f423ed2e6d92",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPCHFX\\1h.parquet",
+    "hash": "9e9d8728edb1344a07a869123e65b4bc65d219aa9c699af5e858e28c1fc34a5c",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPDKK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPDKKX\\1m.parquet",
+    "hash": "2f372d6d79a568e33c899de3ccb6d17caa560d72eeba5cd4eee1baaf33e9b85e",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPDKK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPDKKX\\1h.parquet",
+    "hash": "eeda4a7e7114a7b4fc1ec80a9393c4b0a7ee3df905cfb6220add4024ae34fe86",
+    "price_basis": "unknown",
+    "n": 6648,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPJPYX\\1m.parquet",
+    "hash": "4eb8bb3ea22d26b0d0e9e6b0c0c5d3e522de7a8eb8f55ec52b94b6592788447b",
+    "price_basis": "unknown",
+    "n": 136142,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPJPYX\\1h.parquet",
+    "hash": "e86f185e97d8e54f4d6951e346cc824b17b2414fae8a5bc1c4d99fac66d19738",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPNOK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPNOKX\\1m.parquet",
+    "hash": "dc906c5d6133340ed31dc30cabdcc27c967237889edc787136da34e59f217f41",
+    "price_basis": "unknown",
+    "n": 136159,
+    "min": "2026-06-01 21:54:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPNOK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPNOKX\\1h.parquet",
+    "hash": "1678c7f78a5f97c19c4b91ec21d511ce5d8efaa82d9a24d505964178d927fa6b",
+    "price_basis": "unknown",
+    "n": 6646,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPNZD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPNZDX\\1m.parquet",
+    "hash": "816a90096958499e32f7f15754e59a2707f67e7ec58b6bfa85d3075cf0ccc63e",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPNZD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPNZDX\\1h.parquet",
+    "hash": "32577ce5c550637767895043242c3aac3de8999076e4bc710eb889b443fada1a",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPSEK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPSEKX\\1m.parquet",
+    "hash": "2ae3fa55d5d92bf3747e238b94f279d86236555ec4ae16e0addb98e1dcb1cd22",
+    "price_basis": "unknown",
+    "n": 136113,
+    "min": "2026-06-02 02:47:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPSEK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPSEKX\\1h.parquet",
+    "hash": "cc66183b5a13c15967080118b1379c83a5a62daec84236c165f3b0cb31e2ad32",
+    "price_basis": "unknown",
+    "n": 6647,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPSGD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPSGDX\\1m.parquet",
+    "hash": "f1e003644de523944af8b4563d520fe3c35f68ab6a9ab56f716fbff5b4fc7a36",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPSGD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPSGDX\\1h.parquet",
+    "hash": "50719fa58b4f42c58d08415ff470ff1a98cd0a923394ec4f3c419954ea271db7",
+    "price_basis": "unknown",
+    "n": 6648,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPTRY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPTRYX\\1m.parquet",
+    "hash": "81f3854fa0b698023bb60243127b39c5afdef92f5eb9aa8032a92b591a72c71c",
+    "price_basis": "unknown",
+    "n": 136227,
+    "min": "2026-06-01 20:38:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPTRY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPTRYX\\1h.parquet",
+    "hash": "d667b644980e136ebe3fab6246b5de0f4472c84acdbaf7e104e4719318d2fae6",
+    "price_basis": "unknown",
+    "n": 6644,
+    "min": "2025-09-24 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "GBPUSD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPUSDX\\1m.parquet",
+    "hash": "d27faccadaa4c33a60d036d744d4b85ad69a80465b0a7df2fb5f1d9ec8a699ac",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "GBPUSD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\GBPUSDX\\1h.parquet",
+    "hash": "077afea1a20d1c9ab52e16b3ce64266e9d43743b4b64d66e9d7394655d02f95e",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NOKJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NOKJPYX\\1m.parquet",
+    "hash": "177be45b53c336fb481704757082907d3a35e05926f6976221e89de82f9464ec",
+    "price_basis": "unknown",
+    "n": 136113,
+    "min": "2026-06-01 22:06:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NOKJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NOKJPYX\\1h.parquet",
+    "hash": "62a6a7fcc5d9d1ae48e71a4bccd35312a8454912a6251af6030799afcfef5526",
+    "price_basis": "unknown",
+    "n": 8193,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NOKSEK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NOKSEKX\\1m.parquet",
+    "hash": "8cdbca8b41ef916b41f640236c27e26d06ef6fbeaf17c39a9151e2ea98d20132",
+    "price_basis": "unknown",
+    "n": 136087,
+    "min": "2026-06-01 18:42:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NOKSEK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NOKSEKX\\1h.parquet",
+    "hash": "c5acbb33786f9fec498b683a3a46a387da49dc877b8f4ebbc72bcf8307e6c276",
+    "price_basis": "unknown",
+    "n": 8190,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NZDCAD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDCADX\\1m.parquet",
+    "hash": "fdd12f8d9661986ef5e4723190515504de30fe0acb717a679dec677195850b27",
+    "price_basis": "unknown",
+    "n": 136147,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NZDCAD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDCADX\\1h.parquet",
+    "hash": "f0f9ec067333f1a40fd79083c137fb56307746a37042d7f7a6e6b948e4a54948",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NZDCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDCHFX\\1m.parquet",
+    "hash": "df872ad11e695c491a185248f42ae595d1df8b2ebfd04a44ca8c7610db78e9b3",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NZDCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDCHFX\\1h.parquet",
+    "hash": "25179f6059e6b974b2621b5575fdc59e493f27e2dbf186bf266777dcc2536bfd",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NZDJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDJPYX\\1m.parquet",
+    "hash": "0a88ec562335d987c485c372efb2a722bd9043f392279dc93b5c8daf3bf329a1",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NZDJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDJPYX\\1h.parquet",
+    "hash": "47f8a92d6493a8eac7dc3c87464758d6bb6901a0f0d1a3958535b1e3e5c24ce9",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "NZDUSD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDUSDX\\1m.parquet",
+    "hash": "37e9942c4adeb2d2cd9625563382790ddefd3e9c83a7287ab6dcc358fc103d20",
+    "price_basis": "unknown",
+    "n": 136146,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "NZDUSD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\NZDUSDX\\1h.parquet",
+    "hash": "e2e363ed37d7edd43d27264e2aa1f7cc6e795d283b49233f80dfadbb78c2ec90",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "SEKJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\SEKJPYX\\1m.parquet",
+    "hash": "dd49847d6ae71450da2ca8c4b1f32b00d6f378e8e6afa36bbf63be38d232ca01",
+    "price_basis": "unknown",
+    "n": 136115,
+    "min": "2026-06-02 02:47:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "SEKJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\SEKJPYX\\1h.parquet",
+    "hash": "4070e07dd8d5cc2686fba1bb0f113470ece5a9dbe8234d4594ae06dbfa8f9410",
+    "price_basis": "unknown",
+    "n": 8195,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "SGDJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\SGDJPYX\\1m.parquet",
+    "hash": "c89e1d8239d07415ab269c56946923880eb41b64b39a197c0367ea8153c801e6",
+    "price_basis": "unknown",
+    "n": 136130,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "SGDJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\SGDJPYX\\1h.parquet",
+    "hash": "80efd8b6c04bb647f041ae28de58dd8a3944cc76c15e3d9ee547ab3ff11f2770",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDCAD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCADX\\1m.parquet",
+    "hash": "9f6293019510979a70037ce3a5c033afa90fbde9ed555947e50ddd5b1ed8a6ab",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDCAD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCADX\\1h.parquet",
+    "hash": "acc578e00f18b40f6eee7aa6464237b1781879baefc01d512d3149ee8ab786ea",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDCHF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCHFX\\1m.parquet",
+    "hash": "277a30fb9eaa877dc0668c9cfd9b159e0bca258e454fcdd783f19c39b775bae8",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDCHF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCHFX\\1h.parquet",
+    "hash": "9e833a6623bb951faf20fcdecb178da90c3839404b210b88bafae0195c401fcd",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDCNH",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCNHX\\1m.parquet",
+    "hash": "30fde8ccc2fd8dd657053435897f827764c58b579cf696acfb4ae771fc526191",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDCNH",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCNHX\\1h.parquet",
+    "hash": "ccda7c80c7dac12b45ef538bc251d7fc90e848ab7409f729deebdbd10ddaf988",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDCZK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCZKX\\1m.parquet",
+    "hash": "4ae2eb5dc4e742329fbc6c5b60ab16a63ad58f123d0f4aed30b88883efb84199",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:16:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDCZK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDCZKX\\1h.parquet",
+    "hash": "d1946444e11b0709d44d0875052b615054b4f974fd6f6980afe21e167c6f2f68",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDDKK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDDKKX\\1m.parquet",
+    "hash": "71273311212778c716ee155ff43924e8294c5c01fa73846888f7436ce945a87d",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDDKK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDDKKX\\1h.parquet",
+    "hash": "49b3ced8fcfc959f6b537ff4a0e8e68393ce8d30fd5099c0d3918c8c63dba2d7",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDHKD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDHKDX\\1m.parquet",
+    "hash": "deae379efe4d4c52854e2c8eb55e375ce4ca90db0017c56849c74ac7964abcd8",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:14:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDHKD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDHKDX\\1h.parquet",
+    "hash": "2acfa2f5c2cf9793eca5af822b84fb6753375f250db5182e73c0492b39f00ec8",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDHUF",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDHUFX\\1m.parquet",
+    "hash": "9b8dd9eb61713030c1090d3fba8aae166191d6e39b0dcff005de9efa0cd68a10",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:18:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDHUF",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDHUFX\\1h.parquet",
+    "hash": "e08d8798dfb0bf19f6d29b2554f60c289e2edea7b14f3b74ef425ca06732ec82",
+    "price_basis": "unknown",
+    "n": 8193,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDJPY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDJPYX\\1m.parquet",
+    "hash": "e981eaa72042a38fd18365873fb5b43bcb860607a4a1e9594e690b908236adec",
+    "price_basis": "unknown",
+    "n": 135208,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDJPY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDJPYX\\1h.parquet",
+    "hash": "a6bd3a69a33bf932be5ba2efa9a2f49d2c6363837678e52050a1f84c4185000c",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDMXN",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDMXNX\\1m.parquet",
+    "hash": "71912c728fe02c3dbb725ef61fb2f3f8d8c1bd6b98d16d0a15bc85db26e8827b",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDMXN",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDMXNX\\1h.parquet",
+    "hash": "0696ade567cf52966191980961dbb8add3dc6ec2386dcbcae3a46c59ab857744",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDNOK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDNOKX\\1m.parquet",
+    "hash": "d6a824bd13dddf7909f995603305108d84321a9e984c87f05ccbfb8efb1c56b5",
+    "price_basis": "unknown",
+    "n": 135186,
+    "min": "2026-06-01 22:00:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDNOK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDNOKX\\1h.parquet",
+    "hash": "34529d52545e6560f8e7458a14d8863c372559f43b6940431c1c0a6d102f9a29",
+    "price_basis": "unknown",
+    "n": 8193,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDPLN",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDPLNX\\1m.parquet",
+    "hash": "f7c7da66a2177a547321079e652733eb5d03e33614b37b107f05eedc6305a67f",
+    "price_basis": "unknown",
+    "n": 135224,
+    "min": "2026-06-02 03:17:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDPLN",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDPLNX\\1h.parquet",
+    "hash": "6d3475f38047aed4b053914b5482de78138e150aa763b3fbcb24e46a44b764db",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDSEK",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDSEKX\\1m.parquet",
+    "hash": "49a990e50ccad69374bd1f0330d6a4a79d013127713c51e0fe30a0bbb60b1d1a",
+    "price_basis": "unknown",
+    "n": 135192,
+    "min": "2026-06-02 02:48:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDSEK",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDSEKX\\1h.parquet",
+    "hash": "aa009a5a4d08e28f8a4b5465e450bf68e3c3f09d0b7d447644637f298b639d40",
+    "price_basis": "unknown",
+    "n": 8195,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDSGD",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDSGDX\\1m.parquet",
+    "hash": "ba0184982eadefc7775ce80c43c1f3204d7938c485a23df8803e6f17612ec143",
+    "price_basis": "unknown",
+    "n": 135223,
+    "min": "2026-06-02 03:19:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDSGD",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDSGDX\\1h.parquet",
+    "hash": "a16f7c2b93e19038427590c6c47589cc61c144ec53bb9e41f62d660c10dce1cf",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDTHB",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDTHBX\\1m.parquet",
+    "hash": "7cdb49efc3ff39f30d3c589b1da725d45be64d207630eb616a0d9cdb4f6c2d5c",
+    "price_basis": "unknown",
+    "n": 135223,
+    "min": "2026-06-02 02:57:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDTHB",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDTHBX\\1h.parquet",
+    "hash": "ccb1cb48deb45c794411d5fd906b2859da2456efb519f07c1dc1bf84212cf447",
+    "price_basis": "unknown",
+    "n": 8188,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDTRY",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDTRYX\\1m.parquet",
+    "hash": "af5659628e5f17e5e44276f75ed12ce4d7d9908ef2b40c2dd72af33d78272411",
+    "price_basis": "unknown",
+    "n": 134230,
+    "min": "2026-06-01 03:00:00+00:00",
+    "max": "2026-10-09 23:56:00+00:00"
+  },
+  {
+    "symbol": "USDTRY",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDTRYX\\1h.parquet",
+    "hash": "930c1a22f027648b8139ac38227cd2f60d052c8102fca36641aa979705599093",
+    "price_basis": "unknown",
+    "n": 8194,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  },
+  {
+    "symbol": "USDZAR",
+    "interval": "1m",
+    "path": "data\\cache\\mt5\\utc_v2\\USDZARX\\1m.parquet",
+    "hash": "3420ec6c0d8a167fc123941429345e47383244c607e24496c56f95cb261f74dc",
+    "price_basis": "unknown",
+    "n": 135248,
+    "min": "2026-06-02 04:56:00+00:00",
+    "max": "2026-10-09 23:59:00+00:00"
+  },
+  {
+    "symbol": "USDZAR",
+    "interval": "1h",
+    "path": "data\\cache\\mt5\\utc_v2\\USDZARX\\1h.parquet",
+    "hash": "7a83188f4be4446a20fa0120f1bc91834151bd959fbbb4936d6302b87386b091",
+    "price_basis": "unknown",
+    "n": 8196,
+    "min": "2025-06-29 21:00:00+00:00",
+    "max": "2026-10-09 23:00:00+00:00"
+  }
+]

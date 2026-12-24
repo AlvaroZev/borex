@@ -1,0 +1,902 @@
+{
+  "connection": {
+    "path": "C:\\Program Files\\MetaTrader 5 IC Markets Global\\terminal64.exe",
+    "login": 53074439,
+    "server": "ICMarketsSC-Demo",
+    "offset_seconds": 0,
+    "orders_placed": false,
+    "trade_apis_called": false
+  },
+  "start": "2026-10-01 00:00:00+00:00",
+  "end": "2026-10-10 04:33:04.489077+00:00",
+  "log": [
+    {
+      "symbol": "AUDCAD=X",
+      "interval": "1m",
+      "n": 10064,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDCADX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDCHF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDJPY=X",
+      "interval": "1m",
+      "n": 10057,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDNZD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDNZDX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDSGD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDSGDX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDUSD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDUSDX\\1m.parquet"
+    },
+    {
+      "symbol": "CADCHF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CADCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "CADJPY=X",
+      "interval": "1m",
+      "n": 10045,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CADJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "CHFJPY=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CHFJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "CHFSGD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CHFSGDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURAUD=X",
+      "interval": "1m",
+      "n": 10067,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURAUDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURCAD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURCADX\\1m.parquet"
+    },
+    {
+      "symbol": "EURCHF=X",
+      "interval": "1m",
+      "n": 10063,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "EURDKK=X",
+      "interval": "1m",
+      "n": 10034,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURDKKX\\1m.parquet"
+    },
+    {
+      "symbol": "EURGBP=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURGBPX\\1m.parquet"
+    },
+    {
+      "symbol": "EURHKD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURHKDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURJPY=X",
+      "interval": "1m",
+      "n": 10050,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "EURNOK=X",
+      "interval": "1m",
+      "n": 10053,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURNOKX\\1m.parquet"
+    },
+    {
+      "symbol": "EURNZD=X",
+      "interval": "1m",
+      "n": 10064,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURNZDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURPLN=X",
+      "interval": "1m",
+      "n": 10068,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURPLNX\\1m.parquet"
+    },
+    {
+      "symbol": "EURSEK=X",
+      "interval": "1m",
+      "n": 10063,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURSEKX\\1m.parquet"
+    },
+    {
+      "symbol": "EURSGD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURSGDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURTRY=X",
+      "interval": "1m",
+      "n": 10043,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURTRYX\\1m.parquet"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1m.parquet"
+    },
+    {
+      "symbol": "EURZAR=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURZARX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPAUD=X",
+      "interval": "1m",
+      "n": 10068,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPAUDX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPCAD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPCADX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPCHF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPDKK=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPDKKX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPJPY=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPNOK=X",
+      "interval": "1m",
+      "n": 10056,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPNOKX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPNZD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPNZDX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPSEK=X",
+      "interval": "1m",
+      "n": 10066,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPSEKX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPSGD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPSGDX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPTRY=X",
+      "interval": "1m",
+      "n": 10044,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPTRYX\\1m.parquet"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPUSDX\\1m.parquet"
+    },
+    {
+      "symbol": "NOKJPY=X",
+      "interval": "1m",
+      "n": 10051,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NOKJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "NOKSEK=X",
+      "interval": "1m",
+      "n": 10043,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NOKSEKX\\1m.parquet"
+    },
+    {
+      "symbol": "NZDCAD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDCADX\\1m.parquet"
+    },
+    {
+      "symbol": "NZDCHF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "NZDJPY=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "NZDUSD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDUSDX\\1m.parquet"
+    },
+    {
+      "symbol": "SEKJPY=X",
+      "interval": "1m",
+      "n": 10061,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\SEKJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "SGDJPY=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\SGDJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "USDCAD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCADX\\1m.parquet"
+    },
+    {
+      "symbol": "USDCHF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCHFX\\1m.parquet"
+    },
+    {
+      "symbol": "USDCNH=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCNHX\\1m.parquet"
+    },
+    {
+      "symbol": "USDCZK=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCZKX\\1m.parquet"
+    },
+    {
+      "symbol": "USDDKK=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDDKKX\\1m.parquet"
+    },
+    {
+      "symbol": "USDHKD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDHKDX\\1m.parquet"
+    },
+    {
+      "symbol": "USDHUF=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDHUFX\\1m.parquet"
+    },
+    {
+      "symbol": "USDJPY=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDJPYX\\1m.parquet"
+    },
+    {
+      "symbol": "USDMXN=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDMXNX\\1m.parquet"
+    },
+    {
+      "symbol": "USDNOK=X",
+      "interval": "1m",
+      "n": 10055,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDNOKX\\1m.parquet"
+    },
+    {
+      "symbol": "USDPLN=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDPLNX\\1m.parquet"
+    },
+    {
+      "symbol": "USDSEK=X",
+      "interval": "1m",
+      "n": 10066,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDSEKX\\1m.parquet"
+    },
+    {
+      "symbol": "USDSGD=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDSGDX\\1m.parquet"
+    },
+    {
+      "symbol": "USDTHB=X",
+      "interval": "1m",
+      "n": 10069,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDTHBX\\1m.parquet"
+    },
+    {
+      "symbol": "USDTRY=X",
+      "interval": "1m",
+      "n": 9905,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDTRYX\\1m.parquet"
+    },
+    {
+      "symbol": "USDZAR=X",
+      "interval": "1m",
+      "n": 10080,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDZARX\\1m.parquet"
+    },
+    {
+      "symbol": "AUDCAD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDCADX\\1h.parquet"
+    },
+    {
+      "symbol": "AUDCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "AUDJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "AUDNZD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDNZDX\\1h.parquet"
+    },
+    {
+      "symbol": "AUDSGD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDSGDX\\1h.parquet"
+    },
+    {
+      "symbol": "AUDUSD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\AUDUSDX\\1h.parquet"
+    },
+    {
+      "symbol": "CADCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CADCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "CADJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CADJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "CHFJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CHFJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "CHFSGD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\CHFSGDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURAUD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURAUDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURCAD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURCADX\\1h.parquet"
+    },
+    {
+      "symbol": "EURCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "EURDKK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURDKKX\\1h.parquet"
+    },
+    {
+      "symbol": "EURGBP=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURGBPX\\1h.parquet"
+    },
+    {
+      "symbol": "EURHKD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURHKDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "EURNOK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURNOKX\\1h.parquet"
+    },
+    {
+      "symbol": "EURNZD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURNZDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURPLN=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURPLNX\\1h.parquet"
+    },
+    {
+      "symbol": "EURSEK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURSEKX\\1h.parquet"
+    },
+    {
+      "symbol": "EURSGD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURSGDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURTRY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURTRYX\\1h.parquet"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1h.parquet"
+    },
+    {
+      "symbol": "EURZAR=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURZARX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPAUD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPAUDX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPCAD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPCADX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPDKK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPDKKX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPNOK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPNOKX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPNZD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPNZDX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPSEK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPSEKX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPSGD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPSGDX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPTRY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPTRYX\\1h.parquet"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\GBPUSDX\\1h.parquet"
+    },
+    {
+      "symbol": "NOKJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NOKJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "NOKSEK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NOKSEKX\\1h.parquet"
+    },
+    {
+      "symbol": "NZDCAD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDCADX\\1h.parquet"
+    },
+    {
+      "symbol": "NZDCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "NZDJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "NZDUSD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\NZDUSDX\\1h.parquet"
+    },
+    {
+      "symbol": "SEKJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\SEKJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "SGDJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\SGDJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "USDCAD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCADX\\1h.parquet"
+    },
+    {
+      "symbol": "USDCHF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCHFX\\1h.parquet"
+    },
+    {
+      "symbol": "USDCNH=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCNHX\\1h.parquet"
+    },
+    {
+      "symbol": "USDCZK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDCZKX\\1h.parquet"
+    },
+    {
+      "symbol": "USDDKK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDDKKX\\1h.parquet"
+    },
+    {
+      "symbol": "USDHKD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDHKDX\\1h.parquet"
+    },
+    {
+      "symbol": "USDHUF=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDHUFX\\1h.parquet"
+    },
+    {
+      "symbol": "USDJPY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDJPYX\\1h.parquet"
+    },
+    {
+      "symbol": "USDMXN=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDMXNX\\1h.parquet"
+    },
+    {
+      "symbol": "USDNOK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDNOKX\\1h.parquet"
+    },
+    {
+      "symbol": "USDPLN=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDPLNX\\1h.parquet"
+    },
+    {
+      "symbol": "USDSEK=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDSEKX\\1h.parquet"
+    },
+    {
+      "symbol": "USDSGD=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDSGDX\\1h.parquet"
+    },
+    {
+      "symbol": "USDTHB=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDTHBX\\1h.parquet"
+    },
+    {
+      "symbol": "USDTRY=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDTRYX\\1h.parquet"
+    },
+    {
+      "symbol": "USDZAR=X",
+      "interval": "1h",
+      "n": 168,
+      "ok": true,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\USDZARX\\1h.parquet"
+    }
+  ],
+  "1m": {
+    "n_files": 60,
+    "n_covering_oct5": 60,
+    "max_end": "2026-10-09 23:59:00+00:00",
+    "min_end": "2026-10-09 23:56:00+00:00",
+    "before_sample_EURUSD": {
+      "exists": true,
+      "n": 128954,
+      "start": "2026-06-02 05:23:00+00:00",
+      "end": "2026-10-02 23:56:00+00:00",
+      "size": 2232418,
+      "mtime_ns": 1791040626935833200,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1m.parquet"
+    },
+    "after_sample_EURUSD": {
+      "exists": true,
+      "n": 136147,
+      "start": "2026-06-02 05:23:00+00:00",
+      "end": "2026-10-09 23:56:00+00:00",
+      "size": 2225112,
+      "mtime_ns": 1791603230860702000,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1m.parquet"
+    }
+  },
+  "1h": {
+    "n_files": 60,
+    "n_covering_oct5": 60,
+    "max_end": "2026-10-09 23:00:00+00:00",
+    "min_end": "2026-10-09 23:00:00+00:00",
+    "before_sample_EURUSD": {
+      "exists": true,
+      "n": 8076,
+      "start": "2025-06-29 21:00:00+00:00",
+      "end": "2026-10-02 23:00:00+00:00",
+      "size": 273641,
+      "mtime_ns": 1791040723128327700,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1h.parquet"
+    },
+    "after_sample_EURUSD": {
+      "exists": true,
+      "n": 8196,
+      "start": "2025-06-29 21:00:00+00:00",
+      "end": "2026-10-09 23:00:00+00:00",
+      "size": 277066,
+      "mtime_ns": 1791603301828640200,
+      "path": "C:\\Users\\azeva\\OneDrive\\Documentos\\work\\trading\\borex-main\\data\\cache\\mt5\\utc_v2\\EURUSDX\\1h.parquet"
+    }
+  }
+}
